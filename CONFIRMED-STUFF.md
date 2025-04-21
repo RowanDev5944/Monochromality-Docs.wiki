@@ -30,7 +30,7 @@ This page is official and its intent is to be used as a guide for people making 
 - The Hub
 - Laser Cutters
 - Lore
-❌ Confirmed to NOT be added in the near future
+## ❌ Confirmed to NOT be added in the near future
 - The Void
 
 ## 🗑️ Blacklisted
