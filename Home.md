@@ -12,4 +12,4 @@ This is the place to look up for everything related to suggestions and confirmed
 
 - Templates for Item suggestions can be found [here](https://github.com/RowanDev5944/Monochromality-Docs/wiki/Item-Template).
 
-- Templates for Groups suggestions can be found [here](https://github.com/RowanDev5944/Monochromality-Docs/wiki/Group-Template).
+- Templates for Groups suggestions can be found [here](https://github.com/RowanDev5944/Monochromality-Docs/wiki/Groups-Template).
