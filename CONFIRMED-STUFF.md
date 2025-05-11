@@ -10,12 +10,14 @@ This page is official and its intent is to be used as a guide for people making 
 - Level 2 Revamp
 - Level 3 Revamp
 - Level 4 Revamp
-- L05T H0P3 Revamp
-- TH3 3ND Revamp
 - Entities Full Revamp
 - Level -0 - "Untextured"
 - Level 999 - "Island of Void"
-- 2 F4R
+
+
+- T̶̫̬̗̝̰̠̣͍̠̥̬́̽̉̀̂̈́͘͜͜h̵̡̡̡̧̡̰̮͇̰̼̖̺̬͋ͅë̵̢̢̧̛̙̝̰̞̜̩͙̘̜̻́̀̅̅́̄̕͠ͅ ̶̢̧̛̭̲̻̩͓̃̿͂̾̋̈́̓̎̂͠ͅẄ̶̫̗̱͓͕̥͜o̶̟̼̅͌̍̈́̇r̸̨̨̯̼̙̙̞̹͖̝̰̿͒̔͝ḷ̷͎̫͊̉͑͒̆̈̚̚̚͝͠͝ͅd̵̨̛̟͖͈̑̓̊͂̀̈̚͜ ̵̨̫̳͈̊̒͐Ẁ̷͈̰̻͓͎̑̊i̷̠̘͔̫̮̱̖͊̈́̒̉̈́̈́͌̈̿͝͝l̵̬̼̣̪͈̓̾̇̒̏̀̄̎̍́̊̽̎̚͠l̷̰̹̘̺̳̹̺͎̣̝̻̥̞͈̈́̅͊͝ ̸͔̼̰̞͎̉̓̕͝Ţ̴͎̹̹̥̫̹̯̟̹̳̯͔̆̓͌̀̉͆͛͛̊̄̕̕͜͠͝u̸̠̹̝̩̒̓͂̈̉̀̈́̍͠r̷̨̧͎̠̤̥̭̼͛͋̌̽͘ṉ̴͓̓͑ ̷̧̧͖̹͈̪͓͚̦̠͇̤͍̎̔̀̎͆́͠͠ G̵̡͓̻̱̲̥̲̬̤̺̖̐ṙ̸̬̀̒̀̌̽̔̌̈̃͆͑͒3̷̜̙͚͙̩͖̞͓͉͒̾̈̑̌͗̚͜ȳ̶̢̛̛̲̠̖̤̘̺͆͑̎̓̔̅̾͋̐̎̈́
+
+
 ## 🥈 Confirmed by admins
 - None
 ## ⏰ Confirmed a long time ago
@@ -60,21 +62,13 @@ Here's some important stuff already in the game. This is useful if you're thinki
 - Level 4 - "Abandoned Office"
 - Level 12 - "Matrix"
 - Level 37 - "Sublimity/Poolrooms"
-- Level 71 - "The V01d Basement"
+- Level 71+ - ---
 - Level 94 - "Motion"
 - Level 998 - "Zenith"
 - Level ! - "Run For Your Life!"
 - M. E. G. Base
 - Terminus
 - The Broken
-- TH3 5H4DY GR3Y
-  - 0zero
-  - 1one
-  - 2two
-  - 3three
-  - 4four
-  - L05T H0P3
-  - TH3 3ND
 - Universal Hub
 - You Cheated
 🦋 Entities
