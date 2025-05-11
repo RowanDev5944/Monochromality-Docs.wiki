@@ -1,5 +1,5 @@
 # 📋 Feature List
-Welcome to the community Feature List page! This is a long list of everything confirmed to come to the game and some important blacklisted ideas or some important stuff already added to the game. If there's an error in this post please open an issue or ping `@Rowmen` in the "Read before posting" post of the official Monochromality Discord.
+Welcome to the community Feature List page! This is a long list of everything confirmed to come to the game and some important blacklisted ideas or some important stuff already added to the game. If there's an error in this post please open an issue or ping `@Rowmen` / `@KronTheDev` in the "Read before posting" page of the official Monochromality Discord.
 
 This page is official and its intent is to be used as a guide for people making suggestions. Though, this page may be outdated at sme point or the game developers' plans might change so please, DO NOT leave a bad review on the game if something from this list is wrong or does not get added to the game. Situations like that could result in this page being shutdown. Don't ruin it for everyone.
 
